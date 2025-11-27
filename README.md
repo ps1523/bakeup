@@ -1,8 +1,39 @@
-# Getting Started with Create React App
+# Campus Connect - College E-Commerce Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A comprehensive e-commerce platform connecting students with local shops and services around their college campus.
 
-## Available Scripts
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+- Firebase account
+
+### Installation
+
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+2. **Setup Firebase Database** ⚠️ IMPORTANT
+   
+   Before running the app, you MUST deploy Firebase Database rules:
+   
+   See detailed instructions in [FIREBASE_SETUP.md](./FIREBASE_SETUP.md)
+   
+   Quick steps:
+   - Go to https://console.firebase.google.com
+   - Select "connect-7e501" project
+   - Create Realtime Database (if not exists)
+   - Deploy rules from `firebase-rules.json`
+
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
+
+## 📋 Available Scripts
 
 In the project directory, you can run:
 
